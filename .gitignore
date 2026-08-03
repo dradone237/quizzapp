@@ -1,0 +1,11 @@
+env.txt
+.env
+.env.*
+
+frontend/node_modules/
+frontend/dist/
+
+backend/target/
+backend/src/main/resources/application-local.yml
+
+*.log
