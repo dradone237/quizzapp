@@ -1,0 +1,11 @@
+DATASOURCE_URL: jdbc:postgresql://localhost:5433/quizzapp
+DATASOURCE_USERNAME: quizzapp
+DATASOURCE_PASSWORD: quizzapp
+FRONTEND_BASE_URL: http://localhost:3000
+BACKEND_BASE_URL: http://localhost:8080/api
+GITHUB_CLIENT_ID: Ov23liSxF4mwHTiCK5mE
+GITHUB_CLIENT_SECRET: a60cf66397407970bad60f79b3e0886cd5923d62
+GOOGLE_CLIENT_ID: 233973865272-rpg9nvpt8f4vt8374vl3kir6lcgf4tpg.apps.googleusercontent.com
+GOOGLE_CLIENT_SECRET: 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
+JWT_SECRET: local-development-jwt-secret-please-change-before-production-2026
+ADMIN_EMAIL: dradonetakougang70@gmail.com
